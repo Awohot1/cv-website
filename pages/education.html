@@ -3,17 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Education</title>
+    <meta name="description" content="curicullum vitae(cv)" />
+    <!-- Favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/favicon-io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicon-io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicon-io/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/favicon-io/site.webmanifest" />
+    <title>Taiwo's CV | Education</title>
   </head>
   <body>
-    <main>
+    <header>
       <nav>
-        <a href="/index.html">Home</a>
-        <a href="/pages/contact.html">Contact</a>
+        <a href="/index.html">Home</a> |
+        <a href="contact.html">Contact</a>
       </nav>
+    </header>
+    <main>
       <section id="education">
         <h2>Education</h2>
-        <table>
+        <table border="1">
+          <caption>
+            Educational Background
+          </caption>
           <thead>
             <tr>
               <th scope="col">Year</th>
@@ -23,39 +48,81 @@
           </thead>
           <tbody>
             <tr>
-              <td>2019 - 2021</td>
+              <th scope="row">2019 - 2021</th>
               <td>The Polytechnic, Ibadan</td>
               <td>Higher National Diploma in Mechanical Engineering</td>
             </tr>
             <tr>
-              <td>2016 - 2018</td>
+              <th scope="row">2016 - 2018</th>
               <td>The Polytechnic, Ibadan</td>
               <td>Ordinary National Diploma in Mechanical Engineering</td>
             </tr>
             <tr>
-              <td>2012-2015</td>
+              <th scope="row">2012-2015</th>
               <td>Vocational Training Center</td>
               <td>Certificate in Tilling Vocational Training</td>
             </tr>
             <tr>
-              <td>2008 - 2011</td>
+              <th scope="row">2008 - 2011</th>
               <td>Oladipupo Alayande School of Science (OASOS)</td>
               <td>Senior Secondary Certificate Examination (SSCE)</td>
             </tr>
           </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">
+                This table summarizes my educational background.
+              </td>
+            </tr>
+          </tfoot>
         </table>
       </section>
       <section id="experience">
         <h2>Work Experience</h2>
-        <p>
-          Expertise in mechanical engineering and technical problem-solving.
-        </p>
-        <p>Professional residential and commercial construction projects.</p>
+        <ul>
+          <li>
+            <strong>Mechanical Engineer</strong> at XYZ Engineering Solutions
+            (2022 - Present)
+            <ul>
+              <li>
+                Responsible for designing and implementing mechanical systems.
+              </li>
+              <li>
+                Collaborated with cross-functional teams to deliver projects on
+                time.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Intern</strong> at ABC Manufacturing Co. (2018 - 2019)
+            <ul>
+              <li>
+                Assisted in the design and testing of mechanical components.
+              </li>
+              <li>
+                Gained hands-on experience with CAD software and manufacturing
+                processes.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Apprentice</strong> at Olatunji Marbles (2012 - 2015)
+            <ul>
+              <li>Assisted in the production of marble products.</li>
+              <li>
+                Learned about different types of marble and their applications.
+              </li>
+              <li>
+                Gained hands-on experience in marble cutting and finishing.
+              </li>
+            </ul>
+          </li>
+        </ul>
       </section>
       <a href="#top">Back to top</a>
-      <footer>
-        <p>&copy; 2026 Awolola Taiwo Hassan. All rights reserved.</p>
-      </footer>
     </main>
+    <footer>
+      <p>&copy; 2026 Awolola Taiwo Hassan. All rights reserved.</p>
+    </footer>
   </body>
 </html>
