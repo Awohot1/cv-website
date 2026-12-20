@@ -1,0 +1,3 @@
+[submodule "cv-website"]
+    path = cv-website
+    url = https://github.com/awohot1/cv-website.git
